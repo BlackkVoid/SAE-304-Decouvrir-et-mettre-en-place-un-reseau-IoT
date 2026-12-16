@@ -22,6 +22,7 @@ Après avoir lancé le script python game.py sur le serveur,  un message va s'af
 
 > [!WARNING] 
 > Faites attention !!! Le bloc de diamant peut apparaître N'IMPORTE OÙ dans l'aire de jeu, même le sol et les plafonds des différents étages.
+> De plus, si les joueurs ne volent pas au moment de la génération de l'aire de jeu, ils tombent dans le vide (fait du à la téléportation impossible)
 
 
 
