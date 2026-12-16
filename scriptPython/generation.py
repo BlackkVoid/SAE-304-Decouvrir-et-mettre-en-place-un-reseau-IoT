@@ -37,7 +37,7 @@ def gen():
     
     mc.setBlock(x,y,z,57) #on pose le bloc de diamant
     
-    #mc.player.setTilePos(0,1,0)
+    #mc.player.setTilePos(0,1,0) # teleportation au mileu de l'arene
     
     diamant_pos=(x,y,z)
     victoire_pos=(x,y+1,z)
