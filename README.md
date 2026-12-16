@@ -40,7 +40,8 @@ Groupe :
 >
 > De plus, si les joueurs ne volent pas au moment de la génération de l'aire de jeu, ils tombent dans le vide (fait du à la téléportation impossible)
 
-
+> [!CAUTION]
+> Ce projet n'est pas compatible avec la version Java ou la version Bedrock de Minecraft, mais uniquement avec la version Minecraft Pi Reborn !!
 
 Matériel utilisé:
 
