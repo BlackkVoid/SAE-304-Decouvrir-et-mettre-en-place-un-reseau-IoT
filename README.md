@@ -22,7 +22,7 @@ Groupe :
 <img width="650" height="366" alt="image" src="https://github.com/user-attachments/assets/2ae2fb1e-21cd-42ff-853f-0c9abd3a3dea" />
 
 > [!IMPORTANT]
-> Fonctionnement :
+> Indications de mise en fonctionnement :
 >
 > Il faut au préalable avoir chargé les codes des deux gants connectés (client et serveur)
 > Les gants sont pour nous représentés par un micro-controleur ESP8266 connectés à des boutons poussoirs
