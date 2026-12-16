@@ -19,8 +19,8 @@ Fonctionnement :
 Il faut au préalable avoir chargé les codes des deux gants connectés (client et serveur)
 Après avoir lancé le script python game.py sur le serveur,  un message va s'afficher dans le tchat du jeu, puis l'entièreté de la carte va être effacée. C'est normal, parce qu'une aire de jeu spéciale est construite juste après. Une fois que l'aire de jeu est générée, un nouveau message dans le tchat indique que la partie commence, les pouvoirs des gants sont alors activés et les deux joueurs peuvent partir à la recherche du bloc de diamant.
 
-[!NOTE] 
-Faites attention !!! Le bloc de diamant peut apparaître N'IMPORTE OÙ dans l'aire de jeu, même le sol et les plafonds des différents étages.
+> [!NOTE] 
+> Faites attention !!! Le bloc de diamant peut apparaître N'IMPORTE OÙ dans l'aire de jeu, même le sol et les plafonds des différents étages.
 
 
 
