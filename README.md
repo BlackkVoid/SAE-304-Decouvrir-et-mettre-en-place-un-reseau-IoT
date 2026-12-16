@@ -19,18 +19,18 @@ Lorsqu'un joueur se déplace, il devra savoir s'il se rapproche ou s'éloigne du
 
 Matériel utilisé:
 
-2 Rasberry Pi 4B,
- 2 ESP8266,
- 1 routeur Linksys,
- 8 boutons poussoir,
- 2 breadboard
+- 2 Rasberry Pi 4B,
+- 2 ESP8266,
+- 1 routeur Linksys,
+- 8 boutons poussoir,
+- 2 breadboard
 
 Logiciels utilisés:
 
-Minecraft Pi Reborn,
- IDE Python,
- Arduino,
- Mosquitto MQTT
+- Minecraft Pi Reborn,
+- IDE Python,
+- Arduino,
+- Mosquitto MQTT
  
 Minecraft: Pi edition API Python Library: 
  https://github.com/martinohanlon/mcpi 
