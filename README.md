@@ -24,7 +24,9 @@ Groupe :
 > [!IMPORTANT]
 > Fonctionnement :
 > Il faut au préalable avoir chargé les codes des deux gants connectés (client et serveur)
-Après avoir lancé le script python game.py sur le serveur,  un message va s'afficher dans le tchat du jeu, puis l'entièreté de la carte va être effacée. C'est normal, parce qu'une aire de jeu spéciale est construite juste après. Une fois que l'aire de jeu est générée, un nouveau message dans le tchat indique que la partie commence, les pouvoirs des gants sont alors activés et les deux joueurs peuvent partir à la recherche du bloc de diamant.
+> Les gants sont pour nous représentés par un micro-controleur ESP8266 connectés à des boutons poussoirs
+> Après avoir lancé le script python game.py sur le serveur,  un message va s'afficher dans le tchat du jeu, puis l'entièreté de la carte va être effacée. C'est normal, parce qu'une aire de jeu spéciale est construite juste après.
+> Une fois que l'aire de jeu est générée, un nouveau message dans le tchat indique que la partie commence, les pouvoirs des gants sont alors activés et les deux joueurs peuvent partir à la recherche du bloc de diamant.
 > Au cours de la partie, des messages s'affichent dans le tchat pour indiquer aux deux joueurs leur distance par rapport au bloc de diamant.
 
 > [!WARNING] 
@@ -36,11 +38,11 @@ Après avoir lancé le script python game.py sur le serveur,  un message va s'af
 
 Matériel utilisé:
 
-- 2 Rasberry Pi 4B,
-- 2 ESP8266,
-- 1 routeur Linksys,
+- 2 Rasberry Pi 4B (serveur et client du serveur Minecraft, le serveur héberge également les scripts python),
+- 2 micro-controleurs ESP8266,
+- 1 routeur Linksys (pour créer un réseau local, votre box internet fonctionne très bien pour utiliser ce projet),
 - 8 boutons poussoir,
-- 2 breadboard
+- 2 breadboard (pour une connectique plus pratique)
 
 Logiciels utilisés:
 
