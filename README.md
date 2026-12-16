@@ -15,11 +15,12 @@ Lorsqu'un joueur se déplace, il devra savoir s'il se rapproche ou s'éloigne du
 
 <img width="650" height="366" alt="image" src="https://github.com/user-attachments/assets/2ae2fb1e-21cd-42ff-853f-0c9abd3a3dea" />
 
-Fonctionnement :
-Il faut au préalable avoir chargé les codes des deux gants connectés (client et serveur)
+> [!NOTE]
+> Fonctionnement :
+> Il faut au préalable avoir chargé les codes des deux gants connectés (client et serveur)
 Après avoir lancé le script python game.py sur le serveur,  un message va s'afficher dans le tchat du jeu, puis l'entièreté de la carte va être effacée. C'est normal, parce qu'une aire de jeu spéciale est construite juste après. Une fois que l'aire de jeu est générée, un nouveau message dans le tchat indique que la partie commence, les pouvoirs des gants sont alors activés et les deux joueurs peuvent partir à la recherche du bloc de diamant.
 
-> [!NOTE] 
+> [!WARNING] 
 > Faites attention !!! Le bloc de diamant peut apparaître N'IMPORTE OÙ dans l'aire de jeu, même le sol et les plafonds des différents étages.
 
 
