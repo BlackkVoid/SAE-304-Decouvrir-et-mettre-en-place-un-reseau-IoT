@@ -9,7 +9,9 @@ Matériel requis :
 
 Prérequis avant le lancement :
 
-Il vous faut connecter les boutons poussoirs aux micro-controleurs, 4 à chacun, respectivement sur D4,D1,D2 et D3 (dans cet ordre).  Il faut également que le réseau WiFi permette la communication de tous les appareils (Raspberry Pi et micro-controleurs).  Minecraft Pi Reborn doit être installé sur les deux appareils via ce github : https://github.com/MCPI-Revival/minecraft-pi-reborn
+Il vous faut connecter les boutons poussoirs aux micro-controleurs, 4 à chacun, respectivement sur D4,D1,D2 et D3 (dans cet ordre).  
+Il faut également que le réseau WiFi permette la communication de tous les appareils (Raspberry Pi et micro-controleurs).  
+Minecraft Pi Reborn doit être installé sur les deux appareils via ce github : https://github.com/MCPI-Revival/minecraft-pi-reborn
 
 
 
