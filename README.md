@@ -42,7 +42,7 @@ Logiciels utilisés:
 - Arduino,
 - Mosquitto MQTT
  
-Minecraft: Pi edition API Python Library: 
+Minecraft: Pi edition API Python Library (pour le bon fonctionnement des scripts): 
  https://github.com/martinohanlon/mcpi 
 
  Vidéo démonstration:
