@@ -38,10 +38,10 @@ Groupe :
 > [!WARNING] 
 > Faites attention !!! Le bloc de diamant peut apparaître N'IMPORTE OÙ dans l'aire de jeu, même le sol et les plafonds des différents étages (La destruction de l'arène est donc vivement recommandée pour le bon déroulement de la partie. Aussi, n'ayez crainte, vous ne pouvez pas détruire le bloc de diamant et en poser un différent ne casse pas le jeu).
 >
-> De plus, si les joueurs ne volent pas au moment de la génération de l'aire de jeu, ils tombent dans le vide (fait du à la téléportation impossible)
+> De plus, si les joueurs ne volent pas au moment de la génération de l'aire de jeu, ils tombent dans le vide (fait du à la téléportation impossible).
 
 > [!CAUTION]
-> Ce projet n'est pas compatible avec les versions Java ou Bedrock de Minecraft, mais uniquement avec la version Minecraft Pi Reborn !!
+> Ce projet n'est pas compatible avec les versions Java ou Bedrock de Minecraft, mais uniquement avec la version Minecraft Pi Reborn !! Pensez à prendre cela en compte lors du déploiement du projet !!
 
 Matériel utilisé:
 
