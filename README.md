@@ -45,6 +45,6 @@ Logiciels utilisés:
 Minecraft: Pi edition API Python Library (pour le bon fonctionnement des scripts): 
  https://github.com/martinohanlon/mcpi 
 
- Vidéo démonstration:
+ Voir le script en action:
  https://youtu.be/0frpB59Td1Q
  
