@@ -32,9 +32,11 @@ Groupe :
 > Une fois que l'aire de jeu est générée, un nouveau message dans le tchat indique que la partie commence, les pouvoirs des gants sont alors activés et les deux joueurs peuvent partir à la recherche du bloc de diamant.
 >
 > Au cours de la partie, des messages s'affichent dans le tchat pour indiquer aux deux joueurs leur distance par rapport au bloc de diamant.
+>
+> La partie s'arrête dès qu'un deux deux joueurs se place sur le bloc de diamant. Le script game.py se stoppe alors et les pouvoirs de gants également.
 
 > [!WARNING] 
-> Faites attention !!! Le bloc de diamant peut apparaître N'IMPORTE OÙ dans l'aire de jeu, même le sol et les plafonds des différents étages.
+> Faites attention !!! Le bloc de diamant peut apparaître N'IMPORTE OÙ dans l'aire de jeu, même le sol et les plafonds des différents étages. La destruction de l'arène est donc recommandée pour le bon déroulement de la partie (n'ayez crainte, vous ne pouvez pas détruire le bloc de diamant et en poser un différent ne casse pas le jeu)
 >
 > De plus, si les joueurs ne volent pas au moment de la génération de l'aire de jeu, ils tombent dans le vide (fait du à la téléportation impossible)
 
