@@ -15,6 +15,9 @@ Lorsqu'un joueur se déplace, il devra savoir s'il se rapproche ou s'éloigne du
 
 <img width="650" height="366" alt="image" src="https://github.com/user-attachments/assets/2ae2fb1e-21cd-42ff-853f-0c9abd3a3dea" />
 
+Fonctionnement :
+
+
 
 
 Matériel utilisé:
