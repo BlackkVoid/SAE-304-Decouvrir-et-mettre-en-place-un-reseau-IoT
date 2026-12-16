@@ -7,12 +7,11 @@ Matériel requis :
 - De quoi connecter les raspberry Pi et micro-controleur (réseau WiFi)
 
 
-Branchements nécessaires :
+Prérequis avant le lancement :
 
-Il vous faut connecter les boutons poussoirs aux micro-controleurs, 4 à chacun
-
-Vos deux Raspberry Pi doivent se trouver dans le même réseau et être capables de communiquer entre eux
-Minecraft Pi Reborn doit également être installé sur les deux appareils via ce github : https://github.com/MCPI-Revival/minecraft-pi-reborn
+Il vous faut connecter les boutons poussoirs aux micro-controleurs, 4 à chacun, respectivement sur D4,D1,D2 et D3 (dans cet ordre)
+Il faut également que le réseau WiFi permette la communication de tous les appareils (Raspberry Pi et micro-controleurs)
+Minecraft Pi Reborn doit être installé sur les deux appareils via ce github : https://github.com/MCPI-Revival/minecraft-pi-reborn
 
 
 
